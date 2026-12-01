@@ -1,4 +1,4 @@
-# Generated at: 2026-11-30 10:31:09
+# Generated at: 2026-12-01 17:45:29
 /log info "Loading CN ipv4 address list"
 /ip firewall address-list
 :local ipList {
